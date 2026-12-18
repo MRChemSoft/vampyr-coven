@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+set -euxo pipefail
+
+# conda-forge only has VAMPyR 1.0rc1. No arch flags, since Binder runs the
+# image on other machines than it is built on.
+export SKBUILD_CONFIGURE_OPTIONS="-DENABLE_ARCH_FLAGS=OFF"
+# pip would keep an older build, since the version is always 0.3a0
+python -m pip uninstall -y vampyr
+python -m pip install -vvv git+https://github.com/MRChemSoft/vampyr.git@698091ed33ae6b47b256195d1a96fe272c2f7a9e
+
+python -c "import vampyr; print(vampyr.__file__)"
