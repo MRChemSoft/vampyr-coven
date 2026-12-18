@@ -5,6 +5,8 @@
 
 A **C**ollection **O**f **V**AMPyR **E**ducational **N**otebooks
 
+Rendered at https://mrchemsoft.github.io/vampyr-coven/.
+
 This accompanies the paper [_VAMPyR -- A High-Level Python Library for Mathematical Operations in a Multiwavelets Representation_](https://arxiv.org/abs/2402.08377).
 
 ## Credit and license

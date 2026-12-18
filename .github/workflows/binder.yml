@@ -10,6 +10,8 @@ concurrency:
 
 jobs:
   build:
+    # on a fork this would commit the fork's image tag to the branch
+    if: github.repository == 'MRChemSoft/vampyr-coven'
     runs-on: ubuntu-latest
     
     name: Run repo2docker

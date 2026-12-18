@@ -3,17 +3,17 @@
 Setting up your system
 ======================
 
-To use the VAMPyR Python package, you have two main options: working online or setting up your local environment.
+On `Binder <https://mybinder.org/v2/gh/MRChemSoft/vampyr-coven/main?urlpath=lab%2Ftree%2Fcontent%2Fnotebooks>`_ the notebooks run without any setup.
 
-For online access, `Binder <https://mybinder.org>`_ allows you to run the Jupyter notebooks in the cloud without any local setup.
+To run them on your own machine, install `Miniconda <https://docs.conda.io/en/latest/miniconda.html>`_ and then
 
-For local use, setting up your Python environment correctly is crucial. The `Conda package and environment manager <https://docs.conda.io/en/latest/>`_ is recommended for installing binary packages, including VAMPyR, in an isolated and reproducible software environment.
+.. code-block:: bash
 
-For installation instructions, please refer to the VAMPyR GitHub repository:
+   git clone https://github.com/MRChemSoft/vampyr-coven.git
+   cd vampyr-coven
+   conda env create -f environment.yml
+   conda activate vampyr-coven
+   ./postBuild
+   jupyter lab content/notebooks
 
-- `VAMPyR <https://github.com/MRChemSoft/vampyr/blob/master/README.md>`_
-
-Install Miniconda
-^^^^^^^^^^^^^^^^^
-
-To install Miniconda, follow the official `Miniconda installation instructions <https://docs.conda.io/en/latest/miniconda.html>`_.
+``postBuild`` builds VAMPyR from source, because the notebooks need a newer version than the one on conda-forge.
